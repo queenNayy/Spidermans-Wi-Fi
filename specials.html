@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservations & Specials | speicals</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. NAVBAR (Requirement: Active on this specific page) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Spidermans Wi Fi </a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="specials.html">Specials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. PAGE HEADER (Requirement: Clear title + value sentence) -->
+    <header class="bg-warning text-dark py-5">
+        <div class="container text-center">
+            <h1 class="fw-bold">Exclusive Bookings & Schedule</h1>
+            <p class="lead">Check our real-time availability and secure your spot in just a few clicks.</p>
+        </div>
+    </header>
+
+    <!-- 3. MAIN CONTENT (Requirement: Booking Form / Grid) -->
+    <div class="container my-5">
+        <div class="row g-4">
+            <div class="col-md-8">
+                <div class="card shadow-sm p-4">
+                    <h3>Request an Appointment</h3>
+                    <p class="text-muted">Fill out this specific form to initiate your service (SBA Sec 6).</p>
+                    <form>
+                        <div class="row mb-3">
+                            <div class="col">
+                                <label for="bookDate" class="form-label">Preferred Date</label>
+                                <input type="date" class="form-control" id="bookDate" required>
+                            </div>
+                            <div class="col">
+                                <label for="bookTime" class="form-label">Preferred Time</label>
+                                <select class="form-select" id="bookTime" required>
+                                    <option selected disabled>Choose...</option>
+                                    <option>Morning (9am - 12pm)</option>
+                                    <option>Afternoon (1pm - 5pm)</option>
+                                    <option>Evening (6pm - 9pm)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="serviceType" class="form-label">Select Service Tier</label>
+                            <select class="form-select" id="serviceType" required>
+                                <option>Basic Solution</option>
+                                <option>Professional Plan</option>
+                                <option>Elite Experience</option>
+                            </select>
+                        </div>
+                        <!-- 5. CTA (Requirement: Final action button) -->
+                        <button type="button" class="btn btn-dark btn-lg" data-bs-toggle="modal" data-bs-target="#confirmModal">
+                            Submit Reservation Request
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- 4. SUPPORTING INFO (Requirement: Hours, Location, Policies) -->
+            <div class="col-md-4">
+                <div class="bg-light p-4 rounded shadow-sm border">
+                    <h4>Availability Info</h4>
+                    <ul class="list-unstyled mt-3">
+                        <li><strong>Mon - Fri:</strong> 9:00 AM - 9:00 PM</li>
+                        <li><strong>Sat - Sun:</strong> 10:00 AM - 4:00 PM</li>
+                    </ul>
+                    <hr>
+                    <h5>Policies (Sec 6)</h5>
+                    <p class="small text-muted">Cancellations must be made 24 hours in advance. A small processing fee applies to all bookings.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. BOOTSTRAP MODAL (Requirement: Interactive Component) -->
+    <div class="modal fade" id="confirmModal" tabindex="-1" aria-labelledby="confirmModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="confirmModalLabel">Request Received!</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    Thank you for your interest! A team member will contact you within 24 hours to confirm your selection and process the payment according to our revenue model (SBA Section 6).
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Got it!</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7. FOOTER (Requirement: Identical) -->
+    <footer class="py-5 bg-dark text-white mt-auto">
+        <div class="container text-center">
+            <p>&copy; 2026 Business Name | Business-Specific Action Page</p>
+        </div>
+    </footer>
+
+    <!-- Required for Modal to work -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

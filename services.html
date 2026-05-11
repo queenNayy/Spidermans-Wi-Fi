@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | what we servie</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. NAVBAR (Requirement: Active on Services) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Spidermans Wi Fi </a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="specials.html">Specials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. PAGE HEADER (Requirement: Intro sentence from Sec 3) -->
+    <header class="bg-light py-5 border-bottom">
+        <div class="container text-center">
+            <h1 class="display-5 fw-bold">Our Professional Services</h1>
+            <p class="lead">We provide tailored solutions designed specifically for [Target Market] to help you achieve [Result].</p>
+        </div>
+    </header>
+
+    <!-- 3. PRODUCT/SERVICE GRID (Requirement: Cards with Image, Price, & CTA) -->
+    <section class="container my-5">
+        <div class="row g-4">
+            <!-- Service Card 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Basic Service">
+                    <div class="card-body text-center">
+                        <span class="badge bg-secondary mb-2">Essential</span>
+                        <h5 class="card-title">Basic Solution</h5>
+                        <p class="card-text text-muted">A short 2-sentence description from your SBA Section 3 about how this works.</p>
+                        <h4 class="fw-bold text-primary mb-3">$29.99</h4> <!-- SBA Sec 6 -->
+                        <a href="contact.html" class="btn btn-primary">Book This Service</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service Card 2 (Featured) -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow border-primary">
+                    <div class="card-header bg-primary text-white text-center fw-bold">Most Popular</div>
+                    <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Pro Service">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Professional Plan</h5>
+                        <p class="card-text text-muted">A deeper description of your main offering and why it is the best value for your customers.</p>
+                        <h4 class="fw-bold text-primary mb-3">$79.99</h4>
+                        <a href="contact.html" class="btn btn-primary">Book This Service</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service Card 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Elite Service">
+                    <div class="card-body text-center">
+                        <span class="badge bg-dark mb-2">Premium</span>
+                        <h5 class="card-title">Elite Experience</h5>
+                        <p class="card-text text-muted">The high-end version of your solution for clients who want every single feature available.</p>
+                        <h4 class="fw-bold text-primary mb-3">$149.99</h4>
+                        <a href="contact.html" class="btn btn-primary">Book This Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. DIFFERENTIATOR (Requirement: 3-col grid explaining why you are better than competitors) -->
+    <section class="bg-light py-5">
+        <div class="container text-center">
+            <h2 class="mb-5">Why Choose Us?</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="fs-1 text-primary mb-3">★</div>
+                    <h5>Expert Quality</h5>
+                    <p>Unlike Competitor A, we use only certified methods from SBA Section 5.</p>
+                </div>
+                <div class="col-md-4">
+                    <div class="fs-1 text-primary mb-3">⌚</div>
+                    <h5>Faster Delivery</h5>
+                    <p>We guarantee a 24-hour turnaround, beating Competitor B by two full days.</p>
+                </div>
+                <div class="col-md-4">
+                    <div class="fs-1 text-primary mb-3">✔</div>
+                    <h5>Affordable Pricing</h5>
+                    <p>Our pricing model is designed to be accessible for small businesses in our market.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FAQ (Requirement: Interactive Bootstrap Accordion) -->
+    <section class="container my-5">
+        <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+        <div class="accordion shadow-sm" id="serviceFAQ">
+            <!-- Q1 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                        How does the booking process work?
+                    </button>
+                </h2>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#serviceFAQ">
+                    <div class="accordion-body">
+                        Explain your Section 6 payment timing here (e.g., "We require a 50% deposit up front").
+                    </div>
+                </div>
+            </div>
+            <!-- Q2 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                        Do you offer refunds?
+                    </button>
+                </h2>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#serviceFAQ">
+                    <div class="accordion-body">
+                        Insert your policy details here based on your SBA Business Plan.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CTA STRIP (Requirement: Full-width colored band) -->
+    <section class="bg-dark text-white py-5 text-center">
+        <div class="container">
+            <h2 class="fw-bold">Ready to take the next step?</h2>
+            <a href="contact.html" class="btn btn-outline-light btn-lg mt-3 px-5">Book Your Session Now</a>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer class="py-4 bg-dark text-white-50 text-center border-top border-secondary">
+        <div class="container"><p>&copy; 2026 Business Name | Built for SBA Success.</p></div>
+    </footer>
+
+    <!-- Required for Accordion to work -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

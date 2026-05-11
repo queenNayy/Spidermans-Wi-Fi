@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Where to find us</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. NAVBAR (Requirement: Active on Contact) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"> Spidermans Wi Fi</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="specials.html">Specials</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. PAGE HEADER (Requirement: Specific Headline from SBA Sec 7) -->
+    <section class="bg-primary text-white py-5">
+        <div class="container text-center">
+            <h1 class="fw-bold">Book a Session Today</h1>
+            <p class="lead">Have questions? Our team is ready to help you reach your goals.</p>
+        </div>
+    </section>
+
+    <div class="container my-5">
+        <!-- 3. BOOTSTRAP GRID (Requirement: 2-col layout) -->
+        <div class="row g-5">
+            
+            <!-- LEFT COLUMN: CONTACT FORM -->
+            <div class="col-md-7">
+                <h3 class="mb-4">Send Us a Message</h3>
+                <!-- Requirement: All labels linked via for/id + all fields required -->
+                <form id="contactForm" class="p-4 border rounded shadow-sm bg-white">
+                    <div class="mb-3">
+                        <label for="fullName" class="form-label">Full Name</label>
+                        <input type="text" class="form-control" id="fullName" placeholder="Enter your name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="emailAddr" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="emailAddr" placeholder="name@example.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="messageText" class="form-label">Message</label>
+                        <textarea class="form-control" id="messageText" rows="5" placeholder="How can we help you?" required></textarea>
+                    </div>
+                    <!-- Requirement: Specific CTA Label -->
+                    <button type="submit" class="btn btn-primary btn-lg w-100">Send Message</button>
+                </form>
+            </div>
+
+            <!-- RIGHT COLUMN: CONTACT INFO & MAP -->
+            <div class="col-md-5">
+                <div class="contact-info-box p-4 rounded mb-4">
+                    <h3 class="mb-4">Contact Information</h3>
+                    <p><strong>Email:</strong> info@businessname.com</p>
+                    <p><strong>Phone:</strong> (555) 010-2026</p>
+                    <p><strong>Address:</strong> 789 Innovation Way, New York, NY 10001</p>
+                    <hr>
+                    <h5>Follow Us</h5>
+                    <p class="text-primary">Facebook | Instagram | LinkedIn</p>
+                </div>
+
+                <!-- 4. MAP (Requirement: Wrap in figure/section + Fake location) -->
+                <section class="mt-4">
+                    <h5>Our Location</h5>
+                    <figure class="ratio ratio-16x9 border rounded shadow-sm">
+                        <!-- Replace this with a Google Maps Embed iframe if you want extra credit! -->
+                        <div class="bg-light d-flex align-items-center justify-content-center text-muted">
+                            <span>Google Maps Placeholder (Sec 4)</span>
+                        </div>
+                    </figure>
+                </section>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 5. FOOTER (Requirement: Identical Footer) -->
+    <footer class="py-5 bg-dark text-white">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Business Name | Built for SBA Marketing (Sec 7)</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

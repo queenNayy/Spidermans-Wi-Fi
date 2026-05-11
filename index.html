@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Home page</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. NAVBAR (Requirement: Brand Name + Active Home Link) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"> Spidermans Wi Fi</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="specials.html">Specials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION (Requirement: Headline, Subheadline, Primary CTA, Hero Image via CSS) -->
+    <header class="text-center text-white py-5">
+        <div class="container py-5">
+            <h1 class="display-4 fw-bold">Main Value Proposition Headline</h1> <!-- SBA Sec 1 -->
+            <p class="lead mb-4">Target customer pain point subheadline goes here. We solve your problem efficiently.</p> <!-- SBA Sec 4 -->
+            <a href="services.html" class="btn btn-primary btn-lg">Get Started Today</a> <!-- Primary CTA -->
+        </div>
+    </header>
+
+    <!-- 3. SOCIAL PROOF (Requirement: Bootstrap Carousel of Testimonials) -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">What Our Clients Say</h2>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner text-center">
+                    <div class="carousel-item active">
+                        <p class="fs-4 italic">"This business changed the way I handle [Problem]!"</p>
+                        <p><strong>- Happy Client A</strong></p>
+                    </div>
+                    <div class="carousel-item">
+                        <p class="fs-4 italic">"The best service in the 2026 market, hands down."</p>
+                        <p><strong>- Satisfied Customer B</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. FEATURES (Requirement: 3-column Bootstrap Cards) -->
+    <section class="container my-5">
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Service 1">
+                    <div class="card-body">
+                        <h5 class="card-title">Service One</h5> <!-- SBA Sec 3 -->
+                        <p class="card-text">One sentence description of your solution.</p>
+                        <a href="services.html" class="text-decoration-none">Learn More &rarr;</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Service 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Service Two</h5>
+                        <p class="card-text">One sentence description of your solution.</p>
+                        <a href="services.html" class="text-decoration-none">Learn More &rarr;</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Service 3">
+                    <div class="card-body">
+                        <h5 class="card-title">Service Three</h5>
+                        <p class="card-text">One sentence description of your solution.</p>
+                        <a href="services.html" class="text-decoration-none">Learn More &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CTA STRIP (Requirement: Full-width colored band with Headline + Secondary CTA) -->
+    <section class="bg-primary text-white py-5 text-center">
+        <div class="container">
+            <h2 class="fw-bold">Ready to get started?</h2>
+            <p class="mb-4 text-white-50">Book your session today and join the 2026 revolution.</p>
+            <a href="contact.html" class="btn btn-light btn-lg">Book Your Session</a> <!-- Secondary CTA -->
+        </div>
+    </section>
+
+    <!-- 6. FOOTER (Requirement: Business Name, Nav Links, Contact, Copyright) -->
+    <footer class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>BUSINESS NAME</h5>
+                    <p>Contact: info@business.com</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50">Home</a></li>
+                        <li><a href="about.html" class="text-white-50">About</a></li>
+                        <li><a href="contact.html" class="text-white-50">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <p>&copy; 2026 Business Name. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle JS (Required for Carousel/Dropdowns) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
